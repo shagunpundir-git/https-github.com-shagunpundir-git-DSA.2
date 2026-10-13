@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0912-sort-an-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0912-sort-an-array) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0912-sort-an-array) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -83,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1544-make-the-string-great](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1544-make-the-string-great) |
+## Greedy
+|  |
+| ------- |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3727-maximum-alternating-sum-of-squares) |
 <!---LeetCode Topics End-->
