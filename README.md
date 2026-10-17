@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0148-sort-list) |
 | [0202-happy-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0234-palindrome-linked-list) |
+| [0345-reverse-vowels-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0345-reverse-vowels-of-a-string) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0345-reverse-vowels-of-a-string) |
 | [1544-make-the-string-great](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1544-make-the-string-great) |
 ## Greedy
 |  |
