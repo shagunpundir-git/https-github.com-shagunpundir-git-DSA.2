@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0021-merge-two-sorted-lists) |
+| [0143-reorder-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0234-palindrome-linked-list) |
 | [0342-power-of-four](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0342-power-of-four) |
 ## Array
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0148-sort-list) |
 | [0202-happy-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0234-palindrome-linked-list) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0234-palindrome-linked-list) |
 | [1544-make-the-string-great](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1544-make-the-string-great) |
@@ -96,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0234-palindrome-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
