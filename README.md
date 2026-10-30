@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0877-stone-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2396-strictly-palindromic-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2396-strictly-palindromic-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0234-palindrome-linked-list) |
 | [0345-reverse-vowels-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0345-reverse-vowels-of-a-string) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2396-strictly-palindromic-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2396-strictly-palindromic-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0292-nim-game) |
+| [2396-strictly-palindromic-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2396-strictly-palindromic-number) |
 ## Minimax
 |  |
 | ------- |
