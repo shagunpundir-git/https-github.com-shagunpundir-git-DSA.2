@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0912-sort-an-array) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Divide and Conquer
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0148-sort-list) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0912-sort-an-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0912-sort-an-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Heap (Priority Queue)
 |  |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0392-is-subsequence) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2396-strictly-palindromic-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2396-strictly-palindromic-number) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -201,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0145-binary-tree-postorder-traversal) |
+## Binary Search
+|  |
+| ------- |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 <!---LeetCode Topics End-->
