@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0234-palindrome-linked-list) |
 | [0345-reverse-vowels-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0392-is-subsequence) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2396-strictly-palindromic-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2396-strictly-palindromic-number) |
 ## Floyd's Cycle Finding Algorithm
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0392-is-subsequence) |
 | [1544-make-the-string-great](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1544-make-the-string-great) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Greedy
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0070-climbing-stairs) |
+| [0392-is-subsequence](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0877-stone-game) |
 ## Zero-Sum Game
