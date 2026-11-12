@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2942-find-words-containing-character](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2942-find-words-containing-character) |
+| [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3727-maximum-alternating-sum-of-squares) |
