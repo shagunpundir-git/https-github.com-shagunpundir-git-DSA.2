@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0090-subsets-ii) |
 | [0342-power-of-four](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0090-subsets-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0217-contains-duplicate) |
@@ -258,4 +260,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0169-majority-element) |
+## Backtracking
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
