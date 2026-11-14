@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0485-max-consecutive-ones](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0485-max-consecutive-ones) |
 | [0877-stone-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0912-sort-an-array) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
