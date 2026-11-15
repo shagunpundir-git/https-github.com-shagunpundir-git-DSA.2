@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0560-subarray-sum-equals-k) |
 | [0877-stone-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0912-sort-an-array) |
+| [1470-shuffle-the-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1470-shuffle-the-array) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1920-build-array-from-permutation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1920-build-array-from-permutation) |
