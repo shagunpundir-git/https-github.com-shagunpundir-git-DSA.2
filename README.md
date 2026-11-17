@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0169-majority-element) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0151-reverse-words-in-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0383-ransom-note) |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0003-longest-substring-without-repeating-characters) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3364-minimum-positive-sum-subarray) |
 ## Breadth-First Search
 |  |
