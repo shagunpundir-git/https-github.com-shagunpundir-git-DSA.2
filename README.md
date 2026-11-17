@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0877-stone-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2396-strictly-palindromic-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2396-strictly-palindromic-number) |
+| [2652-sum-multiples](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2652-sum-multiples) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
