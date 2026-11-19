@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0002-add-two-numbers) |
+| [0066-plus-one](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0202-happy-number) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0066-plus-one) |
 | [0090-subsets-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0090-subsets-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0169-majority-element) |
