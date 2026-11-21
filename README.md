@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0560-subarray-sum-equals-k) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3364-minimum-positive-sum-subarray) |
