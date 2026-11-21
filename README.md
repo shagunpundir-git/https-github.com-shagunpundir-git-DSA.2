@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0066-plus-one) |
 | [0090-subsets-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0090-subsets-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0143-reorder-list) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0144-binary-tree-preorder-traversal) |
@@ -240,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0509-fibonacci-number) |
@@ -308,4 +312,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0104-maximum-depth-of-binary-tree) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
