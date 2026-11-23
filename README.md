@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0844-backspace-string-compare) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2396-strictly-palindromic-number) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0234-palindrome-linked-list) |
+| [0844-backspace-string-compare](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0844-backspace-string-compare) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1544-make-the-string-great) |
 ## Linked List
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0844-backspace-string-compare) |
 | [1544-make-the-string-great](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1544-make-the-string-great) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0844-backspace-string-compare) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1920-build-array-from-permutation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2011-final-value-of-variable-after-performing-operations) |
