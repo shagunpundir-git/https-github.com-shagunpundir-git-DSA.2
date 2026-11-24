@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0912-sort-an-array) |
 | [1470-shuffle-the-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1470-shuffle-the-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1920-build-array-from-permutation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1920-build-array-from-permutation) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0844-backspace-string-compare) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1544-make-the-string-great](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1544-make-the-string-great) |
 ## Linked List
 |  |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -257,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0877-stone-game) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 ## Zero-Sum Game
 |  |
 | ------- |
@@ -327,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0042-trapping-rain-water) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 ## Design
 |  |
 | ------- |
