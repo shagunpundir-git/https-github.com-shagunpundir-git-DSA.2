@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1920-build-array-from-permutation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0844-backspace-string-compare) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1920-build-array-from-permutation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2243-calculate-digit-sum-of-a-string) |
