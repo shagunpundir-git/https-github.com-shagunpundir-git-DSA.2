@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0342-power-of-four) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0509-fibonacci-number) |
+| [0633-sum-of-square-numbers](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0633-sum-of-square-numbers) |
 | [0877-stone-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0877-stone-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2396-strictly-palindromic-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2396-strictly-palindromic-number) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0392-is-subsequence) |
+| [0633-sum-of-square-numbers](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0633-sum-of-square-numbers) |
 | [0844-backspace-string-compare](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0844-backspace-string-compare) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0633-sum-of-square-numbers](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0633-sum-of-square-numbers) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Prefix Sum
 |  |
