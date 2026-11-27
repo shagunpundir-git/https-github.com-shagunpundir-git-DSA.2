@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0066-plus-one) |
 | [0090-subsets-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0090-subsets-ii) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0018-4sum) |
 | [0148-sort-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0217-contains-duplicate) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0142-linked-list-cycle-ii) |
