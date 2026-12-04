@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2396-strictly-palindromic-number](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2396-strictly-palindromic-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3794-reverse-string-prefix](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2942-find-words-containing-character](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2942-find-words-containing-character) |
 | [3794-reverse-string-prefix](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
