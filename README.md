@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1544-make-the-string-great](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/1544-make-the-string-great) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Linked List
 |  |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2942-find-words-containing-character](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2942-find-words-containing-character) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3794-reverse-string-prefix](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3884-first-matching-character-from-both-ends) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3925-concatenate-array-with-reverse](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3925-concatenate-array-with-reverse) |
 ## Brainteaser
 |  |
