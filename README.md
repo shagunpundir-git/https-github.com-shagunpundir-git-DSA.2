@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0066-plus-one) |
 | [0090-subsets-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0217-contains-duplicate) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0148-sort-list](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0912-sort-an-array) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0169-majority-element) |
@@ -304,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
@@ -320,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Search
