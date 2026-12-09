@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3360-stone-removal-game](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3360-stone-removal-game) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3622-check-divisibility-by-digit-sum-and-product](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/shagunpundir-git/https-github.com-shagunpundir-git-DSA.2/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Bit Manipulation
